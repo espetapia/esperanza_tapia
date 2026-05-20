@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registro</title>
+  <!-- Bootstrap CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container my-5">
+    <h1 class="mb-4">Formulario de registro</h1>
+
+    <form id="registroForm" novalidate>
+      <div class="mb-3">
+        <label for="username" class="form-label">Usuario</label>
+        <input id="username" class="form-control" type="text" />
+        <span id="err-username" class="error-msg"></span>
+      </div>
+
+      <div class="mb-3">
+        <label for="password" class="form-label">Contraseña</label>
+        <input id="password" class="form-control" type="password" />
+        <span id="err-password" class="error-msg"></span>
+      </div>
+
+      <div class="mb-3">
+        <label for="confirm" class="form-label">Confirmar contraseña</label>
+        <input id="confirm" class="form-control" type="password" />
+        <span id="err-confirm" class="error-msg"></span>
+      </div>
+
+      <div class="mb-3">
+        <label for="direccion" class="form-label">Dirección</label>
+        <input id="direccion" class="form-control" type="text" />
+        <span id="err-direccion" class="error-msg"></span>
+      </div>
+
+      <div class="mb-3">
+        <label for="comuna" class="form-label">Comuna</label>
+        <select id="comuna" class="form-select">
+          <option value=""></option>
+          <option value="Valdivia">Valdivia</option>
+            <option value="Corral">Corral</option>
+            <option value="Lanco">Lanco</option>
+            <option value="Los Lagos">Los Lagos</option>
+            <option value="Máfil">Máfil</option>
+            <option value="Mariquina">Mariquina</option>
+            <option value="Paillaco">Paillaco</option>
+            <option value="Panguipulli">Panguipulli</option>
+             <option value="La Unión">La Unión</option>
+             <option value="Futrono">Futrono</option>
+             <option value="Lago Ranco">Lago Ranco</option>
+             <option value="Río Bueno">Río Bueno</option>
+        </select>
+        <span id="err-comuna" class="error-msg"></span>
+      </div>
+
+      <div class="mb-3">
+        <label for="telefono" class="form-label">Teléfono</label>
+        <input id="telefono" class="form-control" type="text" />
+        <span id="err-telefono" class="error-msg"></span>
+      </div>
+
+      <div class="mb-3">
+        <label for="web" class="form-label">Página web</label>
+        <input id="web" class="form-control" type="text" />
+        <span id="err-web" class="error-msg"></span>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Aficiones</label>
+        <div class="d-flex gap-2">
+          <input id="aficionInput" class="form-control" type="text" placeholder="Agregar afición" />
+          <button id="addAficion" class="btn btn-secondary" type="button">Agregar</button>
+        </div>
+        <span id="err-aficiones" class="error-msg"></span>
+        <ul id="aficionesList" class="list-group mt-2"></ul>
+      </div>
+
+      <div class="mb-3">
+        <button id="submitBtn" type="button" class="btn btn-primary">Enviar</button>
+      </div>
+
+      <div id="successMsg" class="alert alert-success" role="alert" style="display:none;"></div>
+    </form>
+  </div>
+
+  <!-- Bootstrap JS bundle (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
